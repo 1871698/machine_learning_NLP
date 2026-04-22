@@ -1,0 +1,84 @@
+{
+  "validation_scheme": "GroupKFold(5) grouped by id prefix before underscore",
+  "train_samples": 25000,
+  "final_training_samples": 25405,
+  "test_samples": 25000,
+  "candidate_results": [],
+  "ensemble_result": {
+    "selected_models": [
+      "word_linear_svc_refined",
+      "word_lr_trigram",
+      "char_lr_wide"
+    ],
+    "accuracy": 0.90984,
+    "auc": 0.97053
+  },
+  "fixed_combination_result": {
+    "selected_models": [
+      "word_linear_svc_refined",
+      "word_lr_trigram",
+      "char_lr_wide"
+    ],
+    "mean_accuracy": 0.90984,
+    "std_accuracy": 0.00584,
+    "mean_auc": 0.97053,
+    "std_auc": 0.001488,
+    "pseudo_labeling_enabled": true,
+    "pseudo_label_threshold": 0.97,
+    "max_pseudo_per_class": 4000,
+    "mean_pseudo_labels_added": 264.8,
+    "folds": [
+      {
+        "fold": 1,
+        "accuracy": 0.903,
+        "auc": 0.96984,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 260
+      },
+      {
+        "fold": 2,
+        "accuracy": 0.9028,
+        "auc": 0.969384,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 249
+      },
+      {
+        "fold": 3,
+        "accuracy": 0.9128,
+        "auc": 0.969119,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 288
+      },
+      {
+        "fold": 4,
+        "accuracy": 0.917,
+        "auc": 0.971146,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 280
+      },
+      {
+        "fold": 5,
+        "accuracy": 0.9136,
+        "auc": 0.97316,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 247
+      }
+    ]
+  },
+  "pseudo_labeling": {
+    "enabled": true,
+    "threshold": 0.97,
+    "max_per_class": 4000,
+    "selected_total": 405,
+    "selected_positive": 61,
+    "selected_negative": 344,
+    "selected_models": [
+      "word_linear_svc_refined",
+      "word_lr_trigram",
+      "char_lr_wide"
+    ],
+    "mean_selected_score": 0.16743,
+    "min_positive_score": 0.970214,
+    "max_negative_score": 0.029984
+  }
+}

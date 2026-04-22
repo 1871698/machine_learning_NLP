@@ -1,0 +1,84 @@
+{
+  "validation_scheme": "GroupKFold(5) grouped by id prefix before underscore",
+  "train_samples": 25000,
+  "final_training_samples": 27256,
+  "test_samples": 25000,
+  "candidate_results": [],
+  "ensemble_result": {
+    "selected_models": [
+      "word_linear_svc_refined",
+      "word_lr_trigram",
+      "char_lr_wide"
+    ],
+    "accuracy": 0.90964,
+    "auc": 0.970457
+  },
+  "fixed_combination_result": {
+    "selected_models": [
+      "word_linear_svc_refined",
+      "word_lr_trigram",
+      "char_lr_wide"
+    ],
+    "mean_accuracy": 0.90964,
+    "std_accuracy": 0.006098,
+    "mean_auc": 0.970457,
+    "std_auc": 0.001481,
+    "pseudo_labeling_enabled": true,
+    "pseudo_label_threshold": 0.95,
+    "max_pseudo_per_class": 4000,
+    "mean_pseudo_labels_added": 1694.4,
+    "folds": [
+      {
+        "fold": 1,
+        "accuracy": 0.9024,
+        "auc": 0.96973,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 1694
+      },
+      {
+        "fold": 2,
+        "accuracy": 0.9024,
+        "auc": 0.969292,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 1639
+      },
+      {
+        "fold": 3,
+        "accuracy": 0.913,
+        "auc": 0.969072,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 1765
+      },
+      {
+        "fold": 4,
+        "accuracy": 0.9172,
+        "auc": 0.971148,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 1736
+      },
+      {
+        "fold": 5,
+        "accuracy": 0.9132,
+        "auc": 0.973043,
+        "validation_samples": 5000,
+        "pseudo_labels_added": 1638
+      }
+    ]
+  },
+  "pseudo_labeling": {
+    "enabled": true,
+    "threshold": 0.95,
+    "max_per_class": 4000,
+    "selected_total": 2256,
+    "selected_positive": 494,
+    "selected_negative": 1762,
+    "selected_models": [
+      "word_linear_svc_refined",
+      "word_lr_trigram",
+      "char_lr_wide"
+    ],
+    "mean_selected_score": 0.239988,
+    "min_positive_score": 0.950012,
+    "max_negative_score": 0.049997
+  }
+}
