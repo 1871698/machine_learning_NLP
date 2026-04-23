@@ -21,7 +21,7 @@ from sklearn.svm import LinearSVC
 
 WHITESPACE_RE = re.compile(r"\s+")
 HTML_BREAK_RE = re.compile(r"<br\s*/?>", flags=re.IGNORECASE)
-DEFAULT_OUTPUT_DIR = Path(r"D:\codeX_project")
+DEFAULT_OUTPUT_DIR = Path(".")
 
 
 def normalize_review(text: str) -> str:
@@ -656,19 +656,19 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--train-path",
         type=Path,
-        default=Path(r"D:\MachineLearning\Word2vec_project\labeledTrainData.tsv"),
+        default=Path("labeledTrainData.tsv"),
         help="Path to labeledTrainData.tsv",
     )
     parser.add_argument(
         "--test-path",
         type=Path,
-        default=Path(r"D:\MachineLearning\Word2vec_project\testData.tsv"),
+        default=Path("testData.tsv"),
         help="Path to testData.tsv",
     )
     parser.add_argument(
         "--unlabeled-path",
         type=Path,
-        default=Path(r"D:\MachineLearning\Word2vec_project\unlabeledTrainData.tsv"),
+        default=Path("unlabeledTrainData.tsv"),
         help="Path to unlabeledTrainData.tsv for pseudo-label training.",
     )
     parser.add_argument(

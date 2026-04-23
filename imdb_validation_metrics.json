@@ -1,125 +1,133 @@
 {
   "validation_scheme": "GroupKFold(5) grouped by id prefix before underscore",
+  "search_configuration": {
+    "weight_search_enabled": true,
+    "weight_search_step": 0.1,
+    "threshold_search_enabled": true,
+    "threshold_search_start": 0.4,
+    "threshold_search_end": 0.6,
+    "threshold_search_step": 0.01
+  },
   "train_samples": 25000,
-  "final_training_samples": 25020,
+  "final_training_samples": 25000,
   "test_samples": 25000,
   "candidate_results": [
     {
       "name": "word_linear_svc_refined",
-      "mean_accuracy": 0.90836,
-      "std_accuracy": 0.005271,
-      "mean_auc": 0.96957,
-      "std_auc": 0.002163,
+      "mean_accuracy": 0.90828,
+      "std_accuracy": 0.004069,
+      "mean_auc": 0.969385,
+      "std_auc": 0.002652,
       "supports_probability": false,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.9028,
-          "auc": 0.968644,
+          "accuracy": 0.907,
+          "auc": 0.966726,
           "validation_samples": 5000
         },
         {
           "fold": 2,
-          "accuracy": 0.9016,
-          "auc": 0.967549,
+          "accuracy": 0.905,
+          "auc": 0.967416,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9106,
-          "auc": 0.968128,
+          "accuracy": 0.912,
+          "auc": 0.972454,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.9116,
-          "auc": 0.969931,
+          "accuracy": 0.9034,
+          "auc": 0.96756,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.9152,
-          "auc": 0.973599,
+          "accuracy": 0.914,
+          "auc": 0.972771,
           "validation_samples": 5000
         }
       ]
     },
     {
       "name": "word_linear_svc",
-      "mean_accuracy": 0.90828,
-      "std_accuracy": 0.005114,
-      "mean_auc": 0.96938,
-      "std_auc": 0.002158,
+      "mean_accuracy": 0.9074,
+      "std_accuracy": 0.003822,
+      "mean_auc": 0.969211,
+      "std_auc": 0.002683,
       "supports_probability": false,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.9042,
-          "auc": 0.968371,
+          "accuracy": 0.9058,
+          "auc": 0.966543,
           "validation_samples": 5000
         },
         {
           "fold": 2,
-          "accuracy": 0.9004,
-          "auc": 0.967571,
+          "accuracy": 0.9054,
+          "auc": 0.967163,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9106,
-          "auc": 0.96774,
+          "accuracy": 0.9112,
+          "auc": 0.972337,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.9134,
-          "auc": 0.969823,
+          "accuracy": 0.9022,
+          "auc": 0.967393,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.9128,
-          "auc": 0.973393,
+          "accuracy": 0.9124,
+          "auc": 0.972618,
           "validation_samples": 5000
         }
       ]
     },
     {
       "name": "word_lr_more_features",
-      "mean_accuracy": 0.90624,
-      "std_accuracy": 0.003721,
-      "mean_auc": 0.968676,
-      "std_auc": 0.002092,
+      "mean_accuracy": 0.9066,
+      "std_accuracy": 0.002771,
+      "mean_auc": 0.968468,
+      "std_auc": 0.002637,
       "supports_probability": true,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.9024,
-          "auc": 0.96753,
+          "accuracy": 0.9074,
+          "auc": 0.965624,
           "validation_samples": 5000
         },
         {
           "fold": 2,
-          "accuracy": 0.9016,
-          "auc": 0.967076,
+          "accuracy": 0.9038,
+          "auc": 0.966396,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9068,
-          "auc": 0.967061,
+          "accuracy": 0.9086,
+          "auc": 0.971261,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.9094,
-          "auc": 0.969138,
+          "accuracy": 0.903,
+          "auc": 0.967045,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.911,
-          "auc": 0.972574,
+          "accuracy": 0.9102,
+          "auc": 0.972012,
           "validation_samples": 5000
         }
       ]
@@ -127,199 +135,279 @@
     {
       "name": "word_lr_trigram",
       "mean_accuracy": 0.90724,
-      "std_accuracy": 0.00352,
-      "mean_auc": 0.968277,
-      "std_auc": 0.002181,
+      "std_accuracy": 0.00349,
+      "mean_auc": 0.96809,
+      "std_auc": 0.002701,
       "supports_probability": true,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.903,
-          "auc": 0.967362,
+          "accuracy": 0.9094,
+          "auc": 0.965361,
           "validation_samples": 5000
         },
         {
           "fold": 2,
-          "accuracy": 0.9038,
-          "auc": 0.966793,
+          "accuracy": 0.9054,
+          "auc": 0.965632,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9078,
-          "auc": 0.966224,
+          "accuracy": 0.9102,
+          "auc": 0.970954,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.909,
-          "auc": 0.968682,
+          "accuracy": 0.9012,
+          "auc": 0.966793,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.9126,
-          "auc": 0.972323,
+          "accuracy": 0.91,
+          "auc": 0.971708,
           "validation_samples": 5000
         }
       ]
     },
     {
       "name": "word_lr_base",
-      "mean_accuracy": 0.90496,
-      "std_accuracy": 0.003218,
-      "mean_auc": 0.968078,
-      "std_auc": 0.002086,
+      "mean_accuracy": 0.9062,
+      "std_accuracy": 0.002985,
+      "mean_auc": 0.967894,
+      "std_auc": 0.002678,
       "supports_probability": true,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.9024,
-          "auc": 0.967025,
+          "accuracy": 0.9084,
+          "auc": 0.965036,
           "validation_samples": 5000
         },
         {
           "fold": 2,
-          "accuracy": 0.9004,
-          "auc": 0.966553,
+          "accuracy": 0.9034,
+          "auc": 0.96573,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9052,
-          "auc": 0.966361,
+          "accuracy": 0.9086,
+          "auc": 0.970826,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.9078,
-          "auc": 0.968472,
+          "accuracy": 0.9018,
+          "auc": 0.966468,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.909,
-          "auc": 0.97198,
+          "accuracy": 0.9088,
+          "auc": 0.971412,
           "validation_samples": 5000
         }
       ]
     },
     {
       "name": "word_lr_binary",
-      "mean_accuracy": 0.9054,
-      "std_accuracy": 0.003868,
-      "mean_auc": 0.967663,
-      "std_auc": 0.001977,
+      "mean_accuracy": 0.9044,
+      "std_accuracy": 0.003505,
+      "mean_auc": 0.967578,
+      "std_auc": 0.002697,
       "supports_probability": true,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.8998,
-          "auc": 0.966446,
+          "accuracy": 0.906,
+          "auc": 0.96452,
           "validation_samples": 5000
         },
         {
           "fold": 2,
           "accuracy": 0.902,
-          "auc": 0.966923,
+          "auc": 0.9652,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9074,
-          "auc": 0.965775,
+          "accuracy": 0.9068,
+          "auc": 0.970094,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.9076,
-          "auc": 0.967778,
+          "accuracy": 0.8988,
+          "auc": 0.966719,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.9102,
-          "auc": 0.971395,
+          "accuracy": 0.9084,
+          "auc": 0.971358,
+          "validation_samples": 5000
+        }
+      ]
+    },
+    {
+      "name": "word_nbsvm_refined",
+      "mean_accuracy": 0.90504,
+      "std_accuracy": 0.003583,
+      "mean_auc": 0.965601,
+      "std_auc": 0.001474,
+      "supports_probability": false,
+      "folds": [
+        {
+          "fold": 1,
+          "accuracy": 0.9046,
+          "auc": 0.964047,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.9,
+          "auc": 0.96461,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.9082,
+          "auc": 0.966948,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.9026,
+          "auc": 0.964631,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.9098,
+          "auc": 0.96777,
+          "validation_samples": 5000
+        }
+      ]
+    },
+    {
+      "name": "word_nbsvm",
+      "mean_accuracy": 0.9044,
+      "std_accuracy": 0.003994,
+      "mean_auc": 0.965202,
+      "std_auc": 0.001445,
+      "supports_probability": false,
+      "folds": [
+        {
+          "fold": 1,
+          "accuracy": 0.9038,
+          "auc": 0.963885,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.8986,
+          "auc": 0.964113,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.908,
+          "auc": 0.966404,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.902,
+          "auc": 0.96417,
+          "validation_samples": 5000
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.9096,
+          "auc": 0.967439,
           "validation_samples": 5000
         }
       ]
     },
     {
       "name": "char_lr_wide",
-      "mean_accuracy": 0.90052,
-      "std_accuracy": 0.003509,
-      "mean_auc": 0.963279,
-      "std_auc": 0.000997,
+      "mean_accuracy": 0.89936,
+      "std_accuracy": 0.003831,
+      "mean_auc": 0.962369,
+      "std_auc": 0.001977,
       "supports_probability": true,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.896,
-          "auc": 0.962686,
+          "accuracy": 0.8968,
+          "auc": 0.96031,
           "validation_samples": 5000
         },
         {
           "fold": 2,
-          "accuracy": 0.8972,
-          "auc": 0.96228,
+          "accuracy": 0.8998,
+          "auc": 0.960841,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9044,
-          "auc": 0.962452,
+          "accuracy": 0.9056,
+          "auc": 0.963913,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.9044,
-          "auc": 0.964434,
+          "accuracy": 0.8942,
+          "auc": 0.96133,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.9006,
-          "auc": 0.964544,
+          "accuracy": 0.9004,
+          "auc": 0.965451,
           "validation_samples": 5000
         }
       ]
     },
     {
       "name": "char_lr",
-      "mean_accuracy": 0.89824,
-      "std_accuracy": 0.004117,
-      "mean_auc": 0.962114,
-      "std_auc": 0.001252,
+      "mean_accuracy": 0.89672,
+      "std_accuracy": 0.002916,
+      "mean_auc": 0.961192,
+      "std_auc": 0.00201,
       "supports_probability": true,
       "folds": [
         {
           "fold": 1,
-          "accuracy": 0.8928,
-          "auc": 0.961133,
+          "accuracy": 0.8948,
+          "auc": 0.959402,
           "validation_samples": 5000
         },
         {
           "fold": 2,
-          "accuracy": 0.894,
-          "auc": 0.960994,
+          "accuracy": 0.8982,
+          "auc": 0.95951,
           "validation_samples": 5000
         },
         {
           "fold": 3,
-          "accuracy": 0.9018,
-          "auc": 0.961163,
+          "accuracy": 0.9006,
+          "auc": 0.962386,
           "validation_samples": 5000
         },
         {
           "fold": 4,
-          "accuracy": 0.903,
-          "auc": 0.963823,
+          "accuracy": 0.8922,
+          "auc": 0.96008,
           "validation_samples": 5000
         },
         {
           "fold": 5,
-          "accuracy": 0.8996,
-          "auc": 0.963455,
+          "accuracy": 0.8978,
+          "auc": 0.964584,
           "validation_samples": 5000
         }
       ]
@@ -328,26 +416,30 @@
   "ensemble_result": {
     "selected_models": [
       "word_linear_svc_refined",
-      "word_lr_trigram",
+      "word_nbsvm_refined",
       "char_lr_wide"
     ],
-    "accuracy": 0.91004,
-    "auc": 0.970554
+    "selected_model_weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "decision_threshold": 0.49,
+    "accuracy": 0.91404,
+    "auc": 0.972867
   },
+  "fixed_combination_result": null,
   "pseudo_labeling": {
     "enabled": true,
     "threshold": 0.985,
     "max_per_class": 4000,
-    "selected_total": 20,
-    "selected_positive": 6,
-    "selected_negative": 14,
+    "selected_total": 0,
+    "selected_positive": 0,
+    "selected_negative": 0,
     "selected_models": [
       "word_linear_svc_refined",
-      "word_lr_trigram",
+      "word_nbsvm_refined",
       "char_lr_wide"
-    ],
-    "mean_selected_score": 0.305094,
-    "min_positive_score": 0.985783,
-    "max_negative_score": 0.014669
+    ]
   }
 }
